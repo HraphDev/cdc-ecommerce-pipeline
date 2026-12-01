@@ -1,0 +1,29 @@
+cat > .gitignore <<'EOF'
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# dbt
+warehouse/dbt_project/target/
+warehouse/dbt_project/dbt_packages/
+warehouse/dbt_project/logs/
+warehouse/dbt_project/.user.yml
+
+# Data (jamais commit le dataset complet)
+data/sample/*
+!data/sample/.gitkeep
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/
+
+# DuckDB local
+*.duckdb
+*.duckdb.wal
+EOF
