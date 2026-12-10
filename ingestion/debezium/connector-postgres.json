@@ -10,11 +10,19 @@
     "database.dbname": "shop",
     "topic.prefix": "cdc",
     "schema.include.list": "public",
-    "table.include.list": "public.orders",
+    "table.include.list": "public.orders,public.order_items,public.customers,public.products,public.sellers",
     "slot.name": "cdc_slot",
     "publication.name": "cdc_publication",
     "publication.autocreate.mode": "filtered",
-    "snapshot.mode": "no_data",
-    "tombstones.on.delete": "false"
+    "snapshot.mode": "initial",
+    "snapshot.fetch.size": "2048",
+    "max.batch.size": "1024",
+    "max.queue.size": "4096",
+    "decimal.handling.mode": "string",
+    "tombstones.on.delete": "false",
+    "key.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "key.converter.schemas.enable": "false",
+    "value.converter": "org.apache.kafka.connect.json.JsonConverter",
+    "value.converter.schemas.enable": "false"
   }
 }

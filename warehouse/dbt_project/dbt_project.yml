@@ -1,0 +1,14 @@
+name: cdc_ecommerce
+version: "0.1.0"
+config-version: 2
+profile: cdc_ecommerce
+
+model-paths: ["models"]
+test-paths: ["tests"]
+
+models:
+  cdc_ecommerce:
+    staging:
+      +materialized: view
+    marts:
+      +materialized: table

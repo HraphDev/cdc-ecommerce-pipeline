@@ -27,3 +27,4 @@ data/sample/*
 *.duckdb
 *.duckdb.wal
 EOF
+data/*.csv
