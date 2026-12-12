@@ -1,2 +1,5 @@
 dbt-duckdb
+duckdb
 confluent-kafka
+psycopg[binary]
+python-dotenv
