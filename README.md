@@ -9,8 +9,6 @@ End-to-end **Change Data Capture (CDC)** pipeline replicating near-real-time cha
 
 ## 📊 Dashboard Preview
 
-*(Add a screenshot of your Metabase dashboard here!)*
-> Take a screenshot of your final "E-commerce Sales Overview" dashboard and save it as `docs/dashboard.png`. Then replace this line with `![Dashboard](docs/dashboard.png)`.
 
 ---
 
