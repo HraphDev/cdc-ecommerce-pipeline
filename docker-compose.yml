@@ -72,6 +72,24 @@ services:
       OFFSET_STORAGE_TOPIC: connect_offsets
       STATUS_STORAGE_TOPIC: connect_statuses
 
+
+
+      # ... (tes autres services postgres, kafka, connect) ...
+
+  metabase:
+    image: metabase/metabase:latest
+    container_name: cdc-metabase
+    ports:
+      - "3000:3000"
+    mem_limit: 2000m
+    environment:
+      - MB_DB_FILE=/metabase-data/metabase.db
+      - JAVA_OPTS=-Xmx1024m
+    volumes:
+      - ./data/warehouse.duckdb:/warehouse.duckdb
+      - metabase_data:/metabase-data
+
 volumes:
   postgres_data:
   kafka_data:
+  metabase_data:
